@@ -64,8 +64,6 @@ O banco inclui dados iniciais para facilitar a avaliação:
 
 # Sugestão de teste:
 
-# Sugestão de teste
-
 Após importar o banco de dados e configurar o arquivo `conexao.php`, recomenda-se testar o sistema pelo fluxo abaixo:
 1. Acessar a página inicial:
    http://localhost/controle-atendimentos/
