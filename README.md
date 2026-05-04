@@ -60,8 +60,7 @@ O banco inclui dados iniciais para facilitar a avaliação:
 
 - Setores: Colegiado, Administração e Biblioteca;
 - Prioridades: Baixa, Média, Alta e Teste imediato;
-- A prioridade "Teste imediato" possui tempo estimado igual a 0 hora para permitir a visualização rápida do destaque de chamados atrasados.
-- Foram deixados dois chamados como exemplo. Um finalizado (Teste 1) e um cancelado (Teste 2). 
+- A prioridade "Teste imediato" possui tempo estimado igual a 0 hora para permitir a visualização rápida do destaque de chamados atrasados. 
 
 # Sugestão de teste:
 
