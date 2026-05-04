@@ -65,9 +65,22 @@ O banco inclui dados iniciais para facilitar a avaliação:
 
 # Sugestão de teste:
 
-1. Criar um novo chamado;
-2. Iniciar o atendimento;
-3. Verificar o tempo em andamento;
-4. Finalizar informando uma solução;
-5. Testar prioridade com tempo 0 para visualizar destaque de atraso;
-6. Visualizar o chamado finalizado ou em qualquer uma das etapas anteriores (pós-criado).
+# Sugestão de teste
+
+Após importar o banco de dados e configurar o arquivo `conexao.php`, recomenda-se testar o sistema pelo fluxo abaixo:
+1. Acessar a página inicial:
+   http://localhost/controle-atendimentos/
+2. Cadastrar ou conferir setores e prioridades já existentes.
+3. Criar um novo chamado informando:
+   - título;
+   - descrição;
+   - setor;
+   - prioridade.
+4. Verificar status do chamado recém aberto.
+5. Na listagem de chamados, clicar em `Iniciar atendimento` / ou cancelar esse chamado e abrir um novo.
+6. Verificar alteração do status do chamado para `Em atendimento`.
+7. Clicar em `Finalizar atendimento`.
+8. Informar uma breve solução para o chamado.
+9. Verificar a alteração do status para `Finalizado` e o tempo total de atendimento.
+10. Para testar o destaque de chamados atrasados, utilizar a prioridade com tempo estimado igual a `0` hora. Essa prioridade foi incluída apenas para facilitar a visualização rápida do destaque durante a avaliação.
+11. Em qualquer fase (pós-abertura) visualizar os detalhes de um chamado.
