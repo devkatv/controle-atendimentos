@@ -1,0 +1,67 @@
+/* ESTILIZAÇÃO PARA AS PÁGINAS EM QUE O USUÁRIO CANCELA OU FINALIZA UM CHAMADO */ 
+
+/* PLANO DE FUNDO */
+body {
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('https://images.unsplash.com/photo-1560264280-88b68371db39?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* RETÂNGULO BRANCO DO FORMULÁRIO */
+.box_form {
+    background-color: white;
+    position: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.575);
+    max-width: 200px;
+    padding: 35px;
+}
+
+/* TÍTULOS PARA CADA SEÇÃO A SER PREENCHIDA */
+label {
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+
+/* CAIXAS PARA INSERÇÃO DE TEXTO */
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #bbbbbb;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+/* BOTÕES */
+button, .btn {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px;
+    background-color: #103e64;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* DESTAQUE AO PASSAR O MOUSE SOBRE OS BOTÕES */
+button:hover, .btn:hover {
+    background-color: #278cdf;
+}

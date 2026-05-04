@@ -1,0 +1,56 @@
+/* ESTILIZAÇÃO PARA A PÁGINA DE VISUALIZAÇÃO DE UM CHAMADO */
+
+/* PLANO DE FUNDO */
+body {
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('https://images.unsplash.com/photo-1560264280-88b68371db39?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* RETÂNGULO BRANCO DO FORMULÁRIO */
+.box_form {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.575);
+    max-width: 400px;
+    width: 100%;
+    padding: 35px;
+}
+
+/* TÍTULOS PARA CADA SEÇÃO A SER PREENCHIDA */
+p {
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+
+/* BOTÕES */
+.btn {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    background-color: #103e64;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* DESTAQUE AO PASSAR O MOUSE SOBRE OS BOTÕES */
+.btn:hover {
+    background-color: #278cdf;
+}
